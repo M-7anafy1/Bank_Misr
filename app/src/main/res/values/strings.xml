@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="username">Username</string>
+    <string name="password1">Password</string>
+    <string name="forgetten">Forget username/ password?</string>
+    <string name="login">Login</string>
+    <string name="need_help">Need help?</string>
+    <string name="contact">" Contact us"</string>
+    <string name="lang">العربية</string>
+</resources>
